@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>دليل رفع المنتجات | Inventory | CSM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <style>
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-  font-family: 'Segoe UI', 'Tahoma', Arial, sans-serif;
-  background: #f4f0f4;
+  font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #F5F9F9;
   color: #222;
   direction: rtl;
   min-height: 100vh;
@@ -31,22 +32,27 @@ body {
   --navy-l: #EAF1F6;
   --brown: #784212;
   --brown-l: #F7EEE6;
+  --bg: #F5F9F9;
+  --border: #E2E8E8;
 }
+h1, .sec-title, .card-head, .role-title, .step-title, .s-title, .ib-title, .al-title, .faq-q { font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif; }
+
 .header { background: var(--purple); color: #fff; padding: 20px 32px 16px; border-bottom: 4px solid var(--teal); }
-.header h1 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+.header h1 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
 .header p { font-size: 12px; opacity: .7; }
 
 .nav-tabs {
-  background: #fff; border-bottom: 2px solid var(--purple); padding: 0 24px;
-  display: flex; gap: 4px; overflow-x: auto; position: sticky; top: 0; z-index: 100;
+  background: #fff; border-bottom: 1px solid var(--border); padding: 12px 20px;
+  display: flex; gap: 8px; flex-wrap: wrap; position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
 }
 .nav-tab {
-  padding: 12px 18px; font-size: 13px; font-weight: 600; color: #888; cursor: pointer;
-  border: none; background: none; border-bottom: 3px solid transparent; white-space: nowrap;
+  padding: 9px 16px; font-size: 12.5px; font-weight: 700; color: var(--teal-d); cursor: pointer;
+  border: none; background: var(--teal-l); border-radius: 20px; white-space: nowrap;
   transition: all .15s; font-family: inherit;
 }
-.nav-tab.active { color: var(--purple); border-bottom-color: var(--purple); }
-.nav-tab:hover:not(.active) { color: var(--purple); background: var(--pur-l); }
+.nav-tab.active { color: #fff; background: var(--teal); }
+.nav-tab:hover:not(.active) { background: #c9ecec; }
 
 .content { max-width: 960px; margin: 0 auto; padding: 24px 20px 60px; }
 .section { display: none; }
@@ -181,6 +187,7 @@ body {
 </head>
 <body>
 
+
 <div class="header">
   <h1>📦 دليل رفع المنتجات — Inventory | مرحلة فحص المخزون</h1>
   <p>دليل موظف نجاح العملاء | توجيه العميل لرفع منتجاته والتنسيق مع فريق رفع المنتجات | رِواء</p>
@@ -200,7 +207,7 @@ body {
   <div id="overview" class="section active">
 
     <div class="alert info">
-      <strong>رفع المنتجات (فحص المخزون)</strong> هي المرحلة الثانية من مراحل التفعيل الخمس. تشمل هذه المرحلة نوعين من العملاء: <strong>عميل جديد</strong> يصله رابط رفع المنتجات تلقائياً عبر التطبيق أو رابط الأتمتة، و<strong>عميل سابق</strong> يتواصل مباشرة لرفع منتجات جديدة. ويتمثل دور موظف نجاح العملاء في توجيه العميل بالشكل الصحيح في كلتا الحالتين، وتحديد القالب المناسب عند الحاجة، ومتابعة الملف حتى تسليمه لفريق رفع المنتجات.
+      <strong>رفع المنتجات (فحص المخزون)</strong> هي المرحلة الثانية من مراحل التفعيل الخمس. تشمل هذه المرحلة نوعين من العملاء: <strong>عميل جديد</strong> يصل إلى رفع المنتجات من خلال تطبيق التاجر (مركز التهيئة)، سواء وصل إليه مباشرة أو عبر رابط أتمتة الإعداد الذي يصله على الواتساب، و<strong>عميل سابق</strong> يتواصل مباشرة لرفع منتجات جديدة. ويتمثل دور موظف نجاح العملاء في توجيه العميل بالشكل الصحيح في كلتا الحالتين، وتحديد القالب المناسب عند الحاجة، ومتابعة الملف حتى تسليمه لفريق رفع المنتجات.
     </div>
 
     <div class="stage-card">
@@ -215,10 +222,6 @@ body {
           </div>
         </div>
         <span class="s-num">٢</span>
-      </div>
-      <div class="duration-badge">
-        <span>⏱️</span><span>مدة المكالمة المقدّرة: <strong>٣ – ٧ دقائق</strong></span>
-        <span class="dur-note">— فهم النشاط وتوجيه العميل للقالب الصحيح</span>
       </div>
       <div class="stage-body">
         <div class="info-box" style="background:#EAF2FF;border-right:4px solid #2874A6">
@@ -249,9 +252,12 @@ body {
     <div class="role-grid">
       <div class="role-card">
         <div class="role-num">عميل جديد</div>
-        <div class="role-title">يصله رابط الرفع تلقائياً</div>
-        <div class="role-desc">يصل العميل الجديد إلى رفع المنتجات من مصدرين: <strong>تطبيق التاجر</strong> (مركز التهيئة — والتفاصيل الكاملة موضحة في تبويب «تجربة العميل في التطبيق»)، أو <strong>رابط أتمتة الإعداد</strong> الذي يصله عبر الواتساب بناءً على إجاباته على أسئلة محددة. ويقتصر دور الموظف هنا على التوجيه والتأكد من فهم العميل للخطوة بشكل صحيح.</div>
-        <a class="link-btn-inline" href="https://fyousef-2023.github.io/Onboarding-Automation/" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--teal-d)">🔗 دليل رحلة أتمتة الإعداد</a>
+        <div class="role-title">يصل إلى رفع المنتجات عبر تطبيق مساعد</div>
+        <div class="role-desc">يصل العميل الجديد إلى رفع المنتجات من خلال <strong>تطبيق مساعد (تطبيق التاجر)</strong> عبر <strong>مركز التهيئة</strong> — والتفاصيل الكاملة موضحة في تبويب «تجربة العميل في التطبيق». وقد يصل إلى التطبيق مباشرة، أو عبر <strong>رابط أتمتة الإعداد</strong> الذي يصله على الواتساب ويوجّهه لتحميل التطبيق ثم إكمال الخطوة من داخله. ويقتصر دور الموظف هنا على التوجيه والتأكد من فهم العميل للخطوة بشكل صحيح.</div>
+        <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:8px">
+          <a class="link-btn-inline" href="https://fyousef-2023.github.io/Getting-Started-Hub/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;color:var(--teal-d)">🔗 دليل مركز التهيئة</a>
+          <a class="link-btn-inline" href="https://fyousef-2023.github.io/Onboarding-Automation/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;color:var(--teal-d)">🔗 دليل رحلة أتمتة الإعداد</a>
+        </div>
       </div>
       <div class="role-card b">
         <div class="role-num">عميل سابق</div>
@@ -521,7 +527,14 @@ body {
       </div>
     </div>
 
-   
+    <a class="article-link alt" href="https://help.rewaa.com/ar-SA/8551900" target="_blank" rel="noopener">
+      <span class="al-ico">🔗</span>
+      <span>
+        <span class="al-title" style="display:block">مقال ذو علاقة: كيف تضيف منتج موزون على منصة رِواء</span>
+        <span class="al-sub">مركز المساعدة — help.rewaa.com</span>
+      </span>
+      <span class="al-arrow">←</span>
+    </a>
 
     <div class="section-block">
       <p class="sec-title">❓ الأسئلة الشائعة</p>
@@ -632,6 +645,7 @@ function fallbackCopy(text) {
   document.body.removeChild(ta);
 }
 </script>
+
 
 </body>
 </html>
