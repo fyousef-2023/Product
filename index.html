@@ -736,64 +736,7 @@ h1, .sec-title, .card-head, .role-title, .step-title, .s-title, .ib-title, .al-t
       </div>
     </div>
 
-    <div class="section-block">
-      <p class="sec-title">🔁 تحديث المنتجات وحذفها</p>
-      <div class="table-scroll">
-        <table class="guide-table">
-          <thead><tr><th>يمكن تحديثه ✓</th><th>لا يمكن تحديثه ✕</th></tr></thead>
-          <tbody>
-            <tr><td>الاسم، الفئة، السعر، الوصف</td><td>الكميات (إذا كانت المحاسبة مثبّتة أو "إغلاق التعديل اليدوي" مفعّل)</td></tr>
-            <tr><td>الرمز التعريفي (يُفضَّل تجنّبه إن كان مربوطًا بقنوات خارجية)</td><td>التكلفة ونوع المنتج — لا يُعدَّلان نهائيًا من خلال القالب</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="alert danger" style="margin-top:14px">
-        🔑 <strong>ProductSystemId</strong> هو المفتاح الذي يتعرّف النظام من خلاله على كل منتج. لا يجوز حذفه أو تغيير مكانه أو تعديل قيمه — وإلا اعتبره النظام بيانات جديدة. التحديث يجب أن يتم على نفس القالب الذي حمّله العميل من حسابه، لا قالب مختلف.
-      </div>
-      <div class="alert warn" style="margin-top:14px">
-        🗑️ <strong>قبل أي حذف:</strong> احرص دومًا على تحميل نسخة من منتجات العميل وحفظها في Notes. حذف منتج متعدد الأنواع يحذف جميع أنواعه المرتبطة؛ حذف منتج بحزمة يحذفه بكامل كمياته وقد يؤثر على منتجات الحزمة؛ حذف منتج مرتبط بفاتورة شراء يفقد العلاقة بينهما (حتى لو أُعيد بنفس SKU)؛ وحذف منتج من المخزون يمنع إصدار مردود مشتريات له لاحقًا.
-      </div>
-    </div>
-
-    <div class="section-block">
-      <p class="sec-title">🚨 تنبيهات شائعة وحدود الباقات</p>
-      <div class="table-scroll">
-        <table class="guide-table">
-          <thead><tr><th>الباقة</th><th>الحد الأقصى للمنتجات</th></tr></thead>
-          <tbody>
-            <tr><td class="tg-type">الباقة الأساسية</td><td class="tg-ex">حتى 1,000 منتج</td></tr>
-            <tr><td class="tg-type">الباقة المتقدمة</td><td class="tg-ex">حتى 3,000 منتج</td></tr>
-            <tr><td class="tg-type">باقة الشركات</td><td class="tg-ex">عدد غير محدود</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="alert warn" style="margin-top:14px">
-        تجاوز الحد يرفض النظام الملف <strong>كاملًا</strong>. تنبيهات أخرى شائعة: استخدام قالب غير مناسب لنوع المنتجات، رموز تعريفية مكررة (باركودات مستخدمة مسبقًا)، ونقص في حقول مخصصة فعّلها العميل كـ"مطلوبة".
-      </div>
-    </div>
-
-    <div class="section-block">
-      <p class="sec-title">💡 خفايا إكسل</p>
-
-      <p style="font-size:13px;font-weight:700;color:var(--purple);margin-bottom:4px">دمج النصوص من أكثر من عمود</p>
-      <div class="code-box">= A2 &amp; " " &amp; B2</div>
-      <div class="code-result">T-Shirt (A2) + XL (B2) ← النتيجة: T-Shirt XL</div>
-
-      <p style="font-size:13px;font-weight:700;color:var(--purple);margin-bottom:4px;margin-top:14px">تمييز الخلايا المكررة (رموز/باركودات)</p>
-      <div class="alert info">ظلّل العمود ← تنسيق شرطي (Conditional Formatting) ← Highlight Cells Rules ← Duplicate Values ← اختر لون التمييز واضغط OK.</div>
-
-      <p style="font-size:13px;font-weight:700;color:var(--purple);margin-bottom:4px;margin-top:14px">VLOOKUP لجلب بيانات من جدول آخر</p>
-      <div class="code-box">=VLOOKUP(A2, D:E, 2, FALSE)</div>
-      <div class="code-result">A2 = القيمة المطلوبة · D:E = نطاق البيانات · 2 = رقم العمود · FALSE = تطابق تام</div>
-
-      <p style="font-size:13px;font-weight:700;color:var(--purple);margin-bottom:4px;margin-top:14px">فقدان الأصفار من الباركود بعد الرفع</p>
-      <div class="code-box">="0000"&amp;546987</div>
-      <div class="code-result">النتيجة: 0000546987 — تأكد أن خلية الباركود محفوظة كنص (Text) قبل رفع الملف</div>
-    </div>
-
-  </div>
-
-</div>
+  
 
 <div class="footer">
   إعداد: <strong>قسم الجودة والتدريب — فريق نجاح العملاء</strong> &nbsp;|&nbsp; رِواء
